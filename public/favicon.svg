@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#1A1A1A"/>
+  <path d="M8 20V10h10M56 20V10H46M8 44v10h10M56 44v10H46" stroke="#5FA8FF" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="32" y="40" font-family="Arial, sans-serif" font-weight="700" font-size="22" fill="#FFFFFF" text-anchor="middle">QF</text>
+</svg>
